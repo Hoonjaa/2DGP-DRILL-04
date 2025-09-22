@@ -9,7 +9,12 @@ def animation1():
     print('animation1')
     frame = 0
     for i in range(5):
-        pass
+        for frame in range(6):
+            clear_canvas()
+            character.clip_draw(frame * 59, 332, 59, 70, 400, 300,236,280)
+            update_canvas()
+            frame = (frame + 1) % 6
+            delay(0.05)
 
 
 def animation2():
