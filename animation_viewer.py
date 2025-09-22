@@ -24,7 +24,7 @@ def animation2():
         x = 0
         for frame in range(10):
             clear_canvas()
-            character.clip_draw(x, 258, frame_widths[frame], 70, 400, 300, frame_widths[frame]*3, 280)
+            character.clip_draw(x, 258, frame_widths[frame], 70, 400, 300, frame_widths[frame]*4, 280)
             update_canvas()
             x += frame_widths[frame]
             delay(0.05)
@@ -32,9 +32,15 @@ def animation2():
 
 def animation3():
     print('animation3')
-    frame = 0
-    for i in range(5):
-        pass
+    frame_widths = [66, 60, 66, 100]
+    for i in range(4):
+        x = 0
+        for frame in range(4):
+            clear_canvas()
+            character.clip_draw(x, 104, frame_widths[frame], 70, 400, 300, frame_widths[frame]*4, 280)
+            update_canvas()
+            x += frame_widths[frame]
+            delay(0.1)
 
 
 def animation4():
@@ -47,10 +53,10 @@ def animation4():
 while True:
     # animation1()
     # delay(1)
-    animation2()
-    delay(1)
-    # animation3()
+    # animation2()
     # delay(1)
+    animation3()
+    delay(1)
     # animation4()
     # delay(1)
 
