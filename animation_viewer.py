@@ -7,22 +7,30 @@ character = load_image('spiderman_sheet.png')
 
 def animation1():
     print('animation1')
-    pass
+    frame = 0
+    for i in range(5):
+        pass
 
 
 def animation2():
     print('animation2')
-    pass
+    frame = 0
+    for i in range(5):
+        pass
 
 
 def animation3():
     print('animation3')
-    pass
+    frame = 0
+    for i in range(5):
+        pass
 
 
 def animation4():
     print('animation4')
-    pass
+    frame = 0
+    for i in range(5):
+        pass
 
 
 while True:
