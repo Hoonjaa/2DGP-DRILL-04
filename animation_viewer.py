@@ -4,7 +4,35 @@ open_canvas()
 
 character = load_image('spiderman_sheet.png')
 
-while True:
+
+def animation1():
+    print('animation1')
     pass
+
+
+def animation2():
+    print('animation2')
+    pass
+
+
+def animation3():
+    print('animation3')
+    pass
+
+
+def animation4():
+    print('animation4')
+    pass
+
+
+while True:
+    animation1()
+    delay(1)
+    animation2()
+    delay(1)
+    animation3()
+    delay(1)
+    animation4()
+    delay(1)
 
 close_canvas()
